@@ -1,0 +1,1 @@
+Marie Lamensch from the Montreal Institute of Genocide and Human Rights Studies (MIGS), Concordia University Montreal will research Sub-Saharan conflicts with Media Cloud under the banner of the MIGS Media Monitoring Project.
